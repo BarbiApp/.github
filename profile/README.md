@@ -22,6 +22,35 @@ Projeto final desenvolvido em equipe, reunindo as matérias de **Desenvolvimento
 
 <br>
 
+## 📸 Telas
+
+### App do aluno
+<table>
+  <tr>
+    <td align="center"><img src="img/aluno-inicio.jpg" width="140" alt="Início do aluno"><br><sub><b>Início</b><br>BarbiApp · escuro</sub></td>
+    <td align="center"><img src="img/aluno-aulas.jpg" width="140" alt="Aulas com reserva de vaga"><br><sub><b>Aulas</b><br>Neon · escuro</sub></td>
+    <td align="center"><img src="img/aluno-evolucao.jpg" width="140" alt="Evolução física com gráfico do peso"><br><sub><b>Evolução</b><br>Natureza · claro</sub></td>
+    <td align="center"><img src="img/aluno-perfil.jpg" width="140" alt="Perfil com escolha de tema"><br><sub><b>Perfil</b><br>BarbiApp · escuro</sub></td>
+  </tr>
+</table>
+
+### App da academia
+<table>
+  <tr>
+    <td align="center"><img src="img/academia-painel.jpg" width="140" alt="Painel do administrador"><br><sub><b>Painel</b><br>Energia · claro</sub></td>
+    <td align="center"><img src="img/academia-aulas.jpg" width="140" alt="Grade de aulas coletivas"><br><sub><b>Aulas coletivas</b><br>Minimalista · claro</sub></td>
+    <td align="center"><img src="img/academia-perfil-aluno.jpg" width="140" alt="Perfil do aluno com bioimpedância"><br><sub><b>Perfil do aluno</b><br>Brutalista · escuro</sub></td>
+  </tr>
+</table>
+
+### Painel web
+<img src="img/web-dashboard.jpg" width="560" alt="Dashboard do painel web com alunos, convites, matrículas, cobranças e aulas do dia">
+
+### Tema da unidade
+<img src="img/temas.png" width="560" alt="Os 10 estilos de tema prontos">
+
+<br>
+
 ## 🚀 Funcionalidades
 
 ### Para o aluno
