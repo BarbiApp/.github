@@ -119,9 +119,9 @@ Web (Next.js) ──┘        │
 
 ## 📊 Em Números
 
-| 📱 Telas no app | 🧱 Componentes | 🔌 Endpoints na API | 🧪 Arquivos de teste |
+| 📱 Telas no app | 🧱 Componentes | 🔌 Endpoints na API | 🧪 Testes automáticos |
 |:---:|:---:|:---:|:---:|
-| **52** | **21** | **99** | **122** |
+| **52** | **21** | **99** | **1.793** |
 
 <br>
 
