@@ -17,6 +17,7 @@ Projeto final desenvolvido em equipe, reunindo as matérias de **Desenvolvimento
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
@@ -55,8 +56,10 @@ Projeto final desenvolvido em equipe, reunindo as matérias de **Desenvolvimento
 
 ### Para o aluno
 - ✅ Ativação da conta por convite enviado pelo WhatsApp
-- ✅ "Treinei hoje" com sequência de dias e calendário de frequência
-- ✅ Ficha de treino, aulas coletivas com reserva de vaga e caixa de avisos
+- ✅ Fichas de treino montadas pelo próprio aluno: dias fixos, vezes por semana ou rodízio
+- ✅ Treino anotado na hora: o Início sugere o próximo treino da ficha, o aluno registra séries e cargas, e o dia entra na frequência, mesmo sem internet
+- ✅ Sequência de dias, calendário de frequência e histórico de treinos
+- ✅ Aulas coletivas com reserva de vaga e caixa de avisos
 - ✅ Evolução física com bioimpedância e gráfico do peso
 - ✅ Matrícula, mensalidades e novidades da academia
 
@@ -74,11 +77,13 @@ Projeto final desenvolvido em equipe, reunindo as matérias de **Desenvolvimento
 O centro do projeto é um único app para Android e iOS, usado tanto pelo aluno quanto pela equipe da academia, cada um com as próprias abas.
 
 - **Arquitetura em camadas:** telas, ViewModels, repositórios e serviços, cada camada falando só com a de baixo
-- **Design system próprio:** tokens de cor, tipografia e espaçamento, 22 componentes reutilizáveis e tema Claro, Escuro ou Sistema
+- **Design system próprio:** tokens de cor, tipografia e espaçamento, 21 componentes reutilizáveis e tema Claro, Escuro ou Sistema
 - **Tema por unidade:** cores e fonte da academia aplicadas em tempo real, com contraste garantido
 - **Autenticação completa:** convite, login, sessão renovada ao abrir o app, recuperação de senha por deep link e acesso por perfil
 - **Acessibilidade e responsividade:** um teste abre cada tela em celular pequeno, em paisagem e com fonte dobrada, e falha se algo estourar
-- **40 telas** com estados de carregando, vazio, erro e sucesso
+- **Funciona sem internet:** banco local SQLite guarda fichas e treinos, e uma fila envia o que foi anotado offline quando a conexão volta
+- **Qualidade contínua:** a cada PR, o GitHub Actions roda a análise estática e mais de 1.200 testes
+- **52 telas** com estados de carregando, vazio, erro e sucesso
 
 ### 🧩 Microsserviços: os serviços em volta da API
 A API em NestJS é a única fonte de dados do sistema. Em volta dela rodam serviços separados, cada um atrás de uma interface e opcional: se um cair, o resto segue funcionando.
@@ -116,7 +121,7 @@ Web (Next.js) ──┘        │
 
 | 📱 Telas no app | 🧱 Componentes | 🔌 Endpoints na API | 🧪 Arquivos de teste |
 |:---:|:---:|:---:|:---:|
-| **40** | **22** | **72** | **107** |
+| **52** | **21** | **99** | **122** |
 
 <br>
 
