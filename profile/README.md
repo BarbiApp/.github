@@ -127,10 +127,13 @@ Web (Next.js) ──┘        │
 
 ## 🔭 Próximos Passos
 
-- 💳 **Pagamentos com Stripe:** mensalidade paga com cartão direto no app
+- 🚀 **Publicação na nuvem:** API, banco e WhatsApp em contêineres, com deploy automático a cada merge na `main`
+- 💳 **Pagamento com cartão:** o aluno paga a mensalidade pelo Stripe direto no app, e a cobrança é baixada sozinha
+- 🔔 **Notificações no celular:** avisos de aula, cobrança e novidades chegando como push, mesmo com o app fechado
+- 💬 **WhatsApp oficial:** convites e links de senha pela API oficial da Meta, no lugar da Evolution
+- 🔗 **Integrações:** catraca, sistema de gestão e relógios esportivos da academia conversando com o BarbiApp por API e webhooks
 - 🏆 **Gamificação:** pontos por treino, trocados por produtos da academia
 - 🧱 **Maior personalização:** um aplicativo modular para cada tipo de negócio
-- 🚀 **Publicação:** sistema publicado num subcontainer
 
 <br>
 
